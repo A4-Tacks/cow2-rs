@@ -432,14 +432,7 @@ where B: ToOwned + ?Sized + Hash,
 mod tests {
     use super::{b, Cow, ToOwned, String};
 
-    struct FromCow;
     struct CowFrom;
-
-    impl<T: ToOwned> From<b::Cow<'_, T>> for FromCow {
-        fn from(_: b::Cow<'_, T>) -> Self {
-            Self
-        }
-    }
 
     impl From<CowFrom> for b::Cow<'_, str> {
         fn from(_: CowFrom) -> Self {
