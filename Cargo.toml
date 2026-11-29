@@ -1,10 +1,10 @@
 [package]
 name = "cow2"
-version = "0.2.6"
+version = "0.2.7"
 edition = "2021"
 
 authors = ["A4-Tacks <wdsjxhno1001@163.com>"]
-keywords = ["no_std", "cow", "string", "str", "slice"]
+keywords = ["cow", "string", "covariant", "variance", "slice"]
 categories = ["no-std", "rust-patterns"]
 description = "Like Cow<B>, but B is covariant"
 
